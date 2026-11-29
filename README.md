@@ -10,6 +10,8 @@
 
 [![dc1c0839.gif](https://i.postimg.cc/hvr8jXX3/dc1c0839.gif)](https://postimg.cc/5QXQKNqw) [F-05-52](https://projectmoon.miraheze.org/wiki/Opened_Can_of_WellCheers/Lobotomy_Corporation) *Fullkin* 灬 ***Non-Human*** ๑ No DNI
 
+[popfetti bingo](https://bingobaker.com/#6b0caa4fc7142823)
+
 ----
 
 <details>
